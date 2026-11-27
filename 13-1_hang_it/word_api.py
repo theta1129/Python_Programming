@@ -38,3 +38,11 @@ def get_word(category="none", words=-1, firstletter="none"):
 
     except Exception as e:
         print(e)
+        raise
+
+def get_rest_api_data():
+    url = "https://rest-api-test-self.vercel.app/api/4"
+    response = requests.get(url, timeout=10)
+    data = response.json()
+    # print(data)
+    return data['posts']
