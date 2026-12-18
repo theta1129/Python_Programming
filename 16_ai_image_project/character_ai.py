@@ -3,32 +3,15 @@
 
 import os
 from dotenv import load_dotenv
-import streamlit as st
+import spaces
 from transformers import pipeline
 
 
 
-# BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-# MODEL_DIR = os.path.join(BASE_DIR, "model")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MODEL_DIR = os.path.join(BASE_DIR, "model")
 
-# ===========================================================
-#  1. 준비하기
-#  - @st.cache_resource : 모델을 처음 사용할 때 한 번만 불러오고,
-#    이후에는 (재실행, 다른 세션에서도) 같은 객체를 재사용
-# ===========================================================
-
-@st.cache_resource(show_spinner="모델 불러오는 중...")
-def get_classifier():
-    load_dotenv()
-    token = os.getenv("HF_TOKEN")
-
-
-    return pipeline(
-        "image-classification",
-        model="RavenOnur/Sign-Language",
-        token=token
-    )
-    # return pipeline("image-classification", model=MODEL_DIR)
+classifier = pipeline("image-classification", model=MODEL_DIR, device="cuda")
 
 
 # ===========================================================
@@ -37,6 +20,5 @@ def get_classifier():
 # ===========================================================
 
 def classify(image):
-    # result = get_classifier()(image, top_k=1)[0]
-    result = get_classifier(image)[0]
+    result = classifier(image, top_k=1)[0]
     return result["label"], result["score"]
