@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# for commit and push
+.cph/
+**/data/captures/
+*.db
+*.safetensors

@@ -130,6 +130,7 @@ def accuracy(inputs, labels):
             ).logits                                                        # 위치마다 다음 토큰의 분류 점수
             # 입력토큰 : 디미고는 경기도 안산에 있어요. </s>
             # 예측    : 경기도? 안산에? 있어요.? </s>? [없음] -> 입력토큰보다 하나 더 적음
+            print(logits)
             predicted = logits[:, :-1].argmax(dim=-1)                       # 각 위치에서 예측한 다음 토큰; -1해주는건 </s>가 왔을 때 더이상 예측할 필요가 없어서
             answer = labels[i:i + batch_size][:, 1:]                        # 실제 다음 토큰 (한 칸씩 밀어서 비교)
             mask = answer != -100                                           # 패딩 칸은 제외

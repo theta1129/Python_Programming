@@ -177,3 +177,8 @@ print("kor" in d2) # False
 print("sci" in d2) # True
 print(80 in d2.values()) # False
 print(100 in d2.values()) # True
+
+# d1 = {"a": 1, "b": 3}
+# d2 = {"c": 1, "b": 2}
+# d3 = {**d1, **d2}
+# print(d3)

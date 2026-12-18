@@ -97,6 +97,7 @@ print(count)
 # 3_Counter : 요소 개수를 자동으로 세어주는 딕셔너리 서브클래스
 from collections import Counter
 print(dict(Counter(words)))
+# print(Counter(words))
 
 
 # 2️⃣ 60점 이상인 경우 합격 설정하기

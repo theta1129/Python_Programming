@@ -43,7 +43,7 @@ t = (10, 20, 30, 40)
 for data in t:
     print(data)
 
-for i, date in enumerate(t):
+for i, data in enumerate(t):
     print(i, data)
 
 
@@ -86,6 +86,19 @@ print(sorted(a, reverse=True)) # reverse 옵션 True
 print(a + (10, 20)) # 두 튜플을 더한 새로운 튜플 생성
 
 # 튜플은 원본 불가이므로, 원본을 바꾸는 extend, append 메소드가 없음
+
+# cf)
+# a = 10,
+# print(a, id(a))
+# a += 10,
+# print(a, id(a))
+
+# a = [10]
+# print(a, id(a))
+# a += [10]
+# print(a, id(a))
+
+# -> 리스트는 +=하면 id가 바뀌지 않음, 튜플은 새로 생기기 때문에 바뀜!
 
 # 튜플 반복하기
 print(a * 2)

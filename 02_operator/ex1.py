@@ -43,6 +43,8 @@ print(1 < 3 < 2) # 1 < 3 and 3 < 2 --> False
 a = True
 b = False
 
+print(a > b) # True
+
 print(a and b)
 print(a or b)
 print(not a)
@@ -56,4 +58,4 @@ b = 0
 if a > 0 or a / b:
     print("yes yes yes")
 else:
-    print("no no no no no")
+    print("no no no no")

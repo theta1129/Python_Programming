@@ -33,12 +33,12 @@ print(a, type(a)) # ['100', '200'] <class 'list'>
 # map
 # map(함수, List 객체)
 a = map(int, input().split())
-print(a, type(a)) # <map object at ..> <class 'list'>; map()은 맵 클래스 생성자임!
+print(a, type(a)) # <map object at ..> <class 'map'>; map()은 맵 클래스 생성자임!
 
 a, b, c = map(int, input().split()) # 언패킹해서 데이터 넣어줌
 print(a, b, c)
 
 # 리스트 변환
-a = list(map(int, input().split))
+a = list(map(int, input().split()))
 print(a, type(a)) # <class 'list'>
 

@@ -110,7 +110,6 @@ print(list(map(list, zip(subjects, scores))))
 print(list(zip(subjects, scores))) # list(x) : x를 순회해서 리스트에 넣음
 print([zip(subjects, scores)]) # [x] : x 자체를 원소 하나로 해서 넣음
 
-
 # ===========================================================
 #  List Comprehension
 #  for문을 이용하여 각 원소에 식을 적용하여 리스트를 만드는 방법

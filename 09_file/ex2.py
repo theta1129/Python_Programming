@@ -53,6 +53,7 @@ print(parsed, type(parsed))
 print(parsed['scores'][0])                      # 100 출력
 print(parsed['subjects'][1])                      # 컴구 출력
 
+dict.setit
 
 # ===========================================================
 #  3. 파이썬 객체 <-> JSON 형식 파일 변환
